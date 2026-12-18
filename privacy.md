@@ -31,9 +31,11 @@ You can turn backup off in your phone's settings. The exact place depends on you
 
 The only way we receive anything from you is if you send us a support email. Then we receive your email address and what you write. We use it only to answer you. Under the GDPR, our legal basis is our legitimate interest in answering your request. We delete the conversation once your request is handled, and at the latest after 12 months.
 
+Our mailbox is provided by Google (Gmail). Your email is therefore stored on Google's servers, which may be outside your country, including in the United States.
+
 ## 6. Who we share data with
 
-Nobody. We do not sell data. This version has no advertising or analytics partners.
+We do not sell data and we do not share it with anyone. The only company that handles data for us is our email provider, and only for the support emails described in section 5. This version has no advertising or analytics partners.
 
 ## 7. Children
 
