@@ -1,6 +1,6 @@
 # Terms of use
 
-Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 18 December 2026
+Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 19 December 2026
 
 By installing or playing **Arrow Scape: Logic Puzzle** you accept these terms.
 
@@ -12,9 +12,9 @@ You may install and play the game for personal, non-commercial use.
 
 Items in the game, such as hints and streak freezes, have no cash value. They cannot be traded or exchanged.
 
-## 3. No purchases and no adverts
+## 3. No purchases; optional adverts
 
-This version of the game has no purchases and no adverts. If we add them in a later version, we will update these terms before that version is released.
+This version of the game has no purchases. It shows optional rewarded adverts from Google AdMob: if you choose to watch one, you get the hint or extra heart shown on the screen once the advert finishes. Adverts are not always available; if none can be shown, you get no reward and can try again later. Rewards have no money value and cannot be exchanged. How adverts use data is explained in the [privacy policy](privacy.md).
 
 ## 4. Fair play
 

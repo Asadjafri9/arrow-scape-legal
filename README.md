@@ -1,6 +1,6 @@
 # Arrow Scape: Logic Puzzle
 
-Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 18 December 2026
+Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 19 December 2026
 
 A calm, minimal arrow puzzle for Android. Tap an arrow and it slides off the board if nothing blocks it.
 
