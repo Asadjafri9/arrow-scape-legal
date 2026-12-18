@@ -1,23 +1,20 @@
 # Delete your account and data
 
-Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 17 December 2026
+Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 18 December 2026
 
-You can delete your **Arrow Scape: Logic Puzzle** account and the data linked to it in two ways.
+This version of **Arrow Scape: Logic Puzzle** has no accounts and stores nothing on our servers. All game data is on your phone, so you can delete it yourself.
 
-## Option 1: in the app
+## How to delete your game data
 
-- Open the game and go to **Settings**.- Tap **Delete account** and confirm.
+- **Reset your progress.** In the game, open **Settings** and tap **Reset progress**. This clears your stars, items and daily streak. Your settings (language, sound, vibration and theme) stay.
+- **Delete everything.** In Android, go to **Settings → Apps → Arrow Scape → Storage → Clear storage**, or uninstall the game. This removes all of the game's data from your phone, including your settings.
 
-## Option 2: by email
+## Android backup
 
-Email [asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com?subject=Delete%20my%20Arrow%20Scape%20account) from the Google account you used to sign in, with the subject "Delete my Arrow Scape account". We will delete your account and cloud data within 30 days and confirm by email.
+If Android backup is on, a copy of the game's data may remain in your Google account's device backup after you delete it from your phone. Android replaces or removes that copy over time. You can manage device backups in your Google account (Google One or Google Drive → Backups), or turn backup off in your phone's settings. DevRemain Studio does not hold that copy.
 
-## What is deleted
+## Support emails
 
-- Your account (email address and user ID) and the progress saved to the cloud.
+If you sent us a support email, we keep it only until your request is handled, and at most 12 months. To ask us to delete it sooner, email [asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com?subject=Delete%20my%20support%20emails).
 
-## What stays
-
-- Progress saved on your phone only. Reset it in Settings or uninstall the game.- Anonymous crash and usage statistics that are not linked to you.- Records of purchases that Google Play and tax law require to keep.
-
-Questions? Email asadjafri.work@gmail.com.
+Questions? Email asadjafri.work@gmail.com

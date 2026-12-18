@@ -1,50 +1,58 @@
 # Privacy policy
 
-Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 17 December 2026
+Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 18 December 2026
 
-This policy explains what **Arrow Scape: Logic Puzzle** ("the game", "we") collects and why. The developer is DevRemain Studio. Contact: [asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com).
+## 1. Who we are
 
-## 1. Data stored on your phone
+The developer of **Arrow Scape: Logic Puzzle** ("the game") is DevRemain Studio. You can contact us at [asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com).
 
-Your progress (levels, stars, coins, items, settings, daily streak) is saved on your device. The game works fully offline. You can reset this data at any time in Settings, or by uninstalling the game.
+## 2. The short version
 
-## 2. Data we may collect
+The game works offline. It does not collect personal data and does not send any data to us or to anyone else. It has no adverts, no analytics, no crash reporting, no accounts and no purchases.
 
-| Data | Why | Who handles it |
-|---|---|---|
-| Advertising ID, device and app information, approximate location (from IP) | Show and measure ads, prevent fraud | Google AdMob |
-| App usage events (for example "level won"), crash logs and diagnostics | Fix bugs and improve the game | Google Firebase (Analytics, Crashlytics) |
-| Purchase confirmations | Unlock Remove ads and coin packs, restore purchases | Google Play Billing (we never see your card details) |
-| Email address and user ID, only if you choose to sign in with Google | Save your progress to your account and restore it on another phone | Google Firebase (Authentication, Firestore) |
+## 3. What is stored on your phone
 
-Some of these features are switched on only in later versions of the game. When they are on, this policy applies.
+The game saves this on your phone only:
 
-## 3. Ads and consent
+- your progress (levels completed and stars)
+- your daily streak
+- your items, such as hints and streak freezes
+- your settings
 
-The game shows ads. Rewarded ads are always optional. Where the law requires it (for example the EEA and UK) you are asked for consent before personalised ads, and you can change your choice later. You can also reset your advertising ID or opt out of ad personalisation in your Android settings.
+We never receive this data. It stays on your phone unless you use Android backup (see section 4).
 
-## 4. Sharing
+## 4. Android backup
 
-We do not sell your personal data. Data is shared only with the service providers listed above, to run the game. We may disclose data if the law requires it.
+Android's backup feature is switched on for the game. If you have backup enabled on your phone, Android may copy the game's data to your Google account so it can be restored on a new phone. Google makes and holds that copy under your Google account. DevRemain Studio cannot see it. Google's own privacy policy applies to it.
 
-## 5. Retention and deletion
+You can turn backup off in your phone's settings. The exact place depends on your phone; on many phones it is under Settings → Google → Backup.
 
-Data on your phone stays until you reset or uninstall. Cloud data stays until you delete your account. See [how to delete your account and data](delete-account.md).
+## 5. Support emails
 
-## 6. Security
+The only way we receive anything from you is if you send us a support email. Then we receive your email address and what you write. We use it only to answer you. Under the GDPR, our legal basis is our legitimate interest in answering your request. We delete the conversation once your request is handled, and at the latest after 12 months.
 
-Data sent to our service providers is encrypted in transit. No method of storage is perfectly secure.
+## 6. Who we share data with
+
+Nobody. We do not sell data. This version has no advertising or analytics partners.
 
 ## 7. Children
 
-The game is not directed to children under 13 and we do not knowingly collect their data. If you think a child gave us data, email us and we will delete it.
+The game is not directed at children under 13. We do not knowingly collect data from children. If you think a child has sent us personal data, email us and we will delete it.
 
 ## 8. Your rights
 
-Depending on where you live, you may have the right to access, correct, delete or export your data and to object to processing. Email us to use these rights.
+Depending on where you live (for example in the EU or UK), you may have the right to:
+
+- access the personal data we hold about you
+- have it corrected
+- have it deleted
+- object to how we use it
+- complain to your local data-protection authority
+
+To use these rights, email us. The only personal data we can hold is a support email you sent us. The game data on your phone is under your control: you can erase it yourself (see [how to delete your data](delete-account.md)).
 
 ## 9. Changes
 
-If we change this policy we will post the new version here and update the date above.
+Before we release a version of the game that adds adverts, analytics, purchases or sign-in, we will update this policy and change the "Last updated" date above.
 
-Questions? Email asadjafri.work@gmail.com.
+Questions? Email asadjafri.work@gmail.com

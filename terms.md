@@ -1,6 +1,6 @@
 # Terms of use
 
-Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 17 December 2026
+Arrow Scape: Logic Puzzle · DevRemain Studio · Last updated: 18 December 2026
 
 By installing or playing **Arrow Scape: Logic Puzzle** you accept these terms.
 
@@ -8,36 +8,26 @@ By installing or playing **Arrow Scape: Logic Puzzle** you accept these terms.
 
 You may install and play the game for personal, non-commercial use.
 
-## 2. Virtual items
+## 2. In-game items
 
-Coins, hints and cosmetic items have no cash value, cannot be traded or transferred, and are not refundable except where the law or Google Play's policies require it.
+Items in the game, such as hints and streak freezes, have no cash value. They cannot be traded or exchanged.
 
-## 3. Purchases
+## 3. No purchases and no adverts
 
-Purchases are processed by Google Play under its terms and refund rules. "Remove ads" and coin packs can be restored with the same Google account.
+This version of the game has no purchases and no adverts. If we add them in a later version, we will update these terms before that version is released.
 
-## 4. Ads
+## 4. Fair play
 
-The game shows ads. Watching a rewarded ad is always optional.
+Do not tamper with the game, for example by modifying it or editing its saved data to get an unfair result, as far as the law allows such a restriction.
 
-## 5. Fair play
+## 5. No warranty and limits of liability
 
-Do not modify the game, cheat the in-game economy, or reverse engineer the game except where the law allows it.
+The game is provided "as is", without promises that it will be free of errors or always available. As far as the law allows, we are not liable for losses from using the game, including loss of game progress. Nothing in these terms limits rights you have by law that cannot be limited.
 
-## 6. Accounts
+## 6. Changes
 
-Signing in is optional. You are responsible for your Google account. You can delete your account at any time (see [Delete account](delete-account.md)).
+We may update the game and these terms. When we change the terms, we will update the "Last updated" date above. If you keep playing after a change, you accept the new terms.
 
-## 7. No warranty and liability
+## 7. Contact
 
-The game is provided "as is". To the extent the law allows, we are not liable for losses from using the game or from losing game progress.
-
-## 8. Changes
-
-We may update the game and these terms. Continued use means you accept the changes.
-
-## 9. Contact
-
-[asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com)
-
-Questions? Email asadjafri.work@gmail.com.
+Questions? Email [asadjafri.work@gmail.com](mailto:asadjafri.work@gmail.com)
